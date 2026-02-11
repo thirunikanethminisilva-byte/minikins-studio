@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", sans-serif;
+}
+
+@layer base {
+
+  body,
+  html {
+    font-family: 'Outfit', sans-serif;
+    @apply bg-[#F7F6F3] text-[#1A1A1A] antialiased selection:bg-gray-200 selection:text-black;
+  }
+}
